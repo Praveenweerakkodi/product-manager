@@ -1,6 +1,6 @@
 "use client";
 
-import { Package, Tag, TrendingUp } from "lucide-react";
+import { Package, Banknote, Tag, TrendingUp } from "lucide-react";
 import { useProducts } from "@/hooks/useProducts";
 
 export function StatsBar() {
@@ -15,7 +15,7 @@ export function StatsBar() {
       bg: "bg-violet-500/10",
     },
     {
-      icon: () => <span className="text-lg font-bold">Rs</span>,
+      icon: Banknote,
       label: "Total Value",
       value: `Rs. ${stats.totalValue.toLocaleString("en-LK", {
         minimumFractionDigits: 2,

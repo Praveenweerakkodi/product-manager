@@ -193,7 +193,7 @@ export default function SettingsPage() {
               {[
                 ["Framework",  "Next.js 16 + React 19"],
                 ["Storage",    "Browser Local Storage"],
-                ["Currency",   "Indian Rupee (Rs.)"],
+                ["Currency",   "Sri Lankan Rupee (LKR)"],
                 ["Categories", "9 product categories"],
                 ["Validation", "Zod + React Hook Form"],
                 ["Styling",    "Tailwind CSS v4"],

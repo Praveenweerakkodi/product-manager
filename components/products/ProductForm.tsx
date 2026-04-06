@@ -4,7 +4,7 @@ import { useState, useRef, ChangeEvent } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import Image from "next/image";
-import { ImageIcon, IndianRupee, Tag, AlignLeft, Type, Upload, X } from "lucide-react";
+import { ImageIcon, Banknote, Tag, AlignLeft, Type, Upload, X } from "lucide-react";
 import { productSchema, ProductSchemaType } from "@/lib/validations";
 import { Product } from "@/types/product";
 import { Button } from "@/components/ui/button";
@@ -115,7 +115,7 @@ export function ProductForm({ product, onSubmit, onCancel, isSubmitting }: Produ
       <div className="grid grid-cols-2 gap-4">
         <div className="space-y-1.5">
           <Label htmlFor="product-price" className="text-sm font-medium flex items-center gap-1.5">
-            <IndianRupee className="w-3.5 h-3.5 text-muted-foreground" />
+            <Banknote className="w-3.5 h-3.5 text-muted-foreground" />
             Price <span className="text-red-500">*</span>
           </Label>
           <div className="relative">

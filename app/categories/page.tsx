@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import Link from "next/link";
-import { Package, Tag, IndianRupee, BarChart3, Moon, Sun, ArrowRight, TrendingUp } from "lucide-react";
+import { Package, Tag, Banknote, BarChart3, Moon, Sun, ArrowRight, TrendingUp } from "lucide-react";
 import { useTheme } from "next-themes";
 import { useProducts } from "@/hooks/useProducts";
 import { Button } from "@/components/ui/button";
@@ -85,7 +85,7 @@ export default function CategoriesPage() {
             { icon: Tag,          label: "Total Categories", value: CATEGORIES.length.toString(),  color: "text-violet-500",  bg: "bg-violet-500/10"  },
             { icon: Package,      label: "Total Products",   value: totalProducts.toString(),      color: "text-indigo-500",  bg: "bg-indigo-500/10"  },
             { icon: BarChart3,    label: "Active Categories",value: activeCount.toString(),        color: "text-emerald-500", bg: "bg-emerald-500/10" },
-            { icon: IndianRupee,  label: "Inventory Value",  value: `Rs. ${totalValue.toLocaleString("en-IN", { maximumFractionDigits: 0 })}`, color: "text-orange-500", bg: "bg-orange-500/10" },
+            { icon: Banknote,  label: "Inventory Value",  value: `Rs. ${totalValue.toLocaleString("en-LK", { maximumFractionDigits: 0 })}`, color: "text-orange-500", bg: "bg-orange-500/10" },
           ].map(({ icon: Icon, label, value, color, bg }) => (
             <div key={label} className="flex items-center gap-3 p-4 rounded-xl border bg-card hover:shadow-sm transition-shadow">
               <div className={`w-10 h-10 rounded-lg ${bg} flex items-center justify-center flex-shrink-0`}>
@@ -148,13 +148,13 @@ export default function CategoriesPage() {
                     <div className="rounded-lg bg-muted/50 px-3 py-2">
                       <p className="text-muted-foreground mb-0.5">Total Value</p>
                       <p className="font-semibold">
-                        Rs.&nbsp;{tv.toLocaleString("en-IN", { maximumFractionDigits: 0 })}
+                        Rs.&nbsp;{tv.toLocaleString("en-LK", { maximumFractionDigits: 0 })}
                       </p>
                     </div>
                     <div className="rounded-lg bg-muted/50 px-3 py-2">
                       <p className="text-muted-foreground mb-0.5">Avg. Price</p>
                       <p className="font-semibold">
-                        Rs.&nbsp;{avgPrice.toLocaleString("en-IN", { maximumFractionDigits: 0 })}
+                        Rs.&nbsp;{avgPrice.toLocaleString("en-LK", { maximumFractionDigits: 0 })}
                       </p>
                     </div>
                   </div>

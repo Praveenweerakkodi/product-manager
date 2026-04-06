@@ -220,7 +220,7 @@ export default function ProductsPage() {
 
                     {/* Date */}
                     <span className="hidden md:block text-xs text-muted-foreground whitespace-nowrap">
-                      {new Date(product.createdAt).toLocaleDateString("en-IN", {
+                      {new Date(product.createdAt).toLocaleDateString("en-LK", {
                         month: "short", day: "numeric", year: "numeric",
                       })}
                     </span>
